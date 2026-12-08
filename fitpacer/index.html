@@ -9,10 +9,10 @@
 <link rel="apple-touch-icon" href="/fitpacer/apple-touch-icon.png">
 <title>FitPacer</title>
 <script>try{var t=localStorage.getItem("fitpacer.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <script type="module" crossorigin src="/fitpacer/assets/main-BAAnKnO_.js"></script>
-  <link rel="modulepreload" crossorigin href="/fitpacer/assets/version-BCL2HIMq.js">
+  <script type="module" crossorigin src="/fitpacer/assets/main-BtwR79G8.js"></script>
+  <link rel="modulepreload" crossorigin href="/fitpacer/assets/version-JMyiXStb.js">
   <link rel="stylesheet" crossorigin href="/fitpacer/assets/version-CEnomOl5.css">
-  <link rel="stylesheet" crossorigin href="/fitpacer/assets/main-Dt3sGK2F.css">
+  <link rel="stylesheet" crossorigin href="/fitpacer/assets/main-D8ij5yup.css">
 <link rel="manifest" href="/fitpacer/manifest.webmanifest"></head>
 <body>
 <header class="top">
@@ -230,12 +230,8 @@
     <textarea id="comment" placeholder="Ex. : 8 pompes seulement à la 3e série, gainage facile, salle chaude…"></textarea>
     <!-- « Étiquettes » (decision of 25/11/2026, variant B): one row, the choice in a sheet (#tagDlg). -->
     <button type="button" class="tagRow" id="tagBtn" aria-haspopup="dialog"><span class="l">Étiquettes</span><span class="v" id="tagV"></span><span class="c" aria-hidden="true">›</span></button>
-    <div class="measures">
-      <div><label for="weight">Poids (facultatif)</label>
-        <div class="row"><input type="text" id="weight" inputmode="decimal" autocomplete="off" placeholder="82,4"> <span class="help inline">kg</span></div></div>
-      <div><label for="waist">Tour de taille (facultatif)</label>
-        <div class="row"><input type="text" id="waist" inputmode="decimal" autocomplete="off" placeholder="94"> <span class="help inline">cm</span></div></div>
-    </div>
+    <!-- Weight and waist (rarely filled, decision of 08/12/2026, variant B): one row, the fields in a sheet (#measDlg). -->
+    <button type="button" class="tagRow" id="measBtn" aria-haspopup="dialog"><span class="l">Mesures</span><span class="v" id="measV"></span><span class="c" aria-hidden="true">›</span></button>
     <h2 class="repT">Rapport pour l’IA</h2>
     <div class="repFile">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg>
@@ -361,6 +357,19 @@
   <p class="tagNote" id="tagNote" hidden></p>
   <button type="button" class="tagEdit" id="tagEdit"></button>
   <button type="button" class="go tagOk" id="tagOk">OK</button>
+</dialog>
+<!-- Weight and waist of the report (optional): opened by « Mesures » on the end screen. -->
+<dialog class="sheetDlg measDlg" id="measDlg" aria-labelledby="measT">
+  <div class="hdl"></div>
+  <h3 id="measT">Mesures</h3>
+  <p class="measSub">Facultatif : reporté dans le rapport pour l’IA, si vous voulez les suivre.</p>
+  <div class="measures">
+    <div><label for="weight">Poids</label>
+      <div class="row"><input type="text" id="weight" inputmode="decimal" autocomplete="off" enterkeyhint="next" placeholder="82,4"> <span class="help inline">kg</span></div></div>
+    <div><label for="waist">Tour de taille</label>
+      <div class="row"><input type="text" id="waist" inputmode="decimal" autocomplete="off" enterkeyhint="done" placeholder="94"> <span class="help inline">cm</span></div></div>
+  </div>
+  <button type="button" class="go tagOk" id="measOk">OK</button>
 </dialog>
 <!-- Restore a backup (core/backup.ts): preview, then « Ajouter » (default) or « Remplacer tout l’historique ». -->
 <input type="file" id="restoreIn" accept=".txt,.json,text/plain,application/json" hidden>
