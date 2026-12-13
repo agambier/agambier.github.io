@@ -7,8 +7,8 @@
 <link rel="icon" href="/fitpacer/dev/favicon-dev.svg" type="image/svg+xml">
 <title>Manuel FitPacer</title>
 <script>try{var t=localStorage.getItem("fitpacer.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <script type="module" crossorigin src="/fitpacer/dev/assets/manuel-DDJG4gex.js"></script>
-  <link rel="modulepreload" crossorigin href="/fitpacer/dev/assets/version-D4tUXiEK.js">
+  <script type="module" crossorigin src="/fitpacer/dev/assets/manuel-DdeW_o9s.js"></script>
+  <link rel="modulepreload" crossorigin href="/fitpacer/dev/assets/version-yrBl4zmQ.js">
   <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/version-DUwlkYKb.css">
   <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/manuel-Bax7s6Z4.css">
 <link rel="manifest" href="/fitpacer/dev/manifest.webmanifest"></head>
@@ -291,7 +291,7 @@
       <h3>Régler une étape</h3>
       <ul>
         <li><b>Nom</b> : tapez-le ou touchez une suggestion.</li>
-        <li><b>Durée</b>, <b>Répétitions</b> ou <b>Max</b> : le chiffre se règle avec <b>−</b> / <b>+</b> ou les valeurs toutes prêtes, et peut aussi se taper (<code>4:00</code>, <code>45 s</code>). En répétitions : au total, par côté, par bras ou par jambe.</li>
+        <li><b>Durée</b>, <b>Répétitions</b> ou <b>Max</b> : le chiffre se règle avec <b>−</b> / <b>+</b> ou les valeurs toutes prêtes, et peut aussi se taper (<code>4:00</code>, <code>45 s</code>). En répétitions : au total, par côté, par bras ou par jambe. <b>Chrono</b> : pour un effort sans durée fixe ; choisissez un objectif (ou aucun) et si la voix doit dire le temps (jamais, ou toutes les 1, 5, 10… minutes).</li>
         <li><b>Réglages</b> : vitesse, pente, charge, cadence, puissance, niveau, allure ou consigne, avec <b>−</b> / <b>+</b>. Deux réglages au plus par étape, plus la <b>plage FC</b> et une <b>note</b>.</li>
       </ul>
       <p>S’il manque quelque chose (le nom par exemple), <b>OK</b> ne ferme pas la fiche : une bulle dit ce qui manque.</p>
@@ -382,6 +382,7 @@ Retour au calme | <span class="p">5:00</span> | 5,5 → 3 km/h par 1 en 3:00 | 0
     <tr><th>Élément</th><th>Comment l’écrire</th><th>Ce que fait l’app</th></tr>
     <tr><td>Étape chronométrée</td><td><code>4:00</code>, <code>45s</code> ou <code>5</code> (minutes)</td><td>Compte à rebours ; l’étape suivante démarre seule.</td></tr>
     <tr><td>Répétitions</td><td><code>x10</code>, <code>x8 par côté</code>, <code>max</code></td><td>Affiche le nombre et attend que vous touchiez <b>Fait ✓</b>.</td></tr>
+    <tr><td>Chrono libre</td><td><code>chrono</code>, <code>chrono 15:00</code>, <code>chrono annonce 5 min</code></td><td>Le chrono monte jusqu’à ce que vous touchiez <b>Terminé ✓</b>. Avec un objectif, la voix dit « Objectif atteint » au passage ; avec « annonce », elle dit le temps régulièrement. Sinon, rien n’est dit.</td></tr>
     <tr><td>Infos</td><td><code>5,5 km/h</code>, <code>7 %</code>, <code>6 kg</code>, <code>niv 8</code>, <code>120 W</code></td><td>Affichées en gros (vitesse, pente, charge…).</td></tr>
     <tr><td>Progression</td><td><code>4 → 5,5 km/h</code> ; options <code>par 1</code>, <code>en 2:00</code></td><td>Change la valeur par paliers, avec bip et annonce vocale à chaque palier.</td></tr>
     <tr><td>Repos</td><td><code>Repos | 1:30</code></td><td>Chrono de repos ; l’exercice suivant est annoncé.</td></tr>
@@ -629,6 +630,8 @@ Retour au calme | <span class="p">5:00</span> | 5,5 → 3 km/h par 1 en 3:00 | 0
       <h3>Exercices en répétitions</h3>
       <p>Pour « Pompes x10 », l’app affiche l’objectif en très gros et attend : touchez <b>Fait ✓</b> quand c’est terminé. Le temps passé est noté (« En cours depuis 0:03 »).</p>
       <p><b>Pas fait le nombre prévu ?</b> Avant <b>Fait ✓</b>, réglez le nombre fait avec <kbd>−</kbd> et <kbd>+</kbd> de part et d’autre du nombre (maintenez pour aller plus vite). Il passe en orange, avec « répétitions faites · objectif 10 ». Si vous avez fait l’objectif, ne touchez à rien. Pour un exercice « max » (le plus possible), le nombre part de celui de la série précédente : réglez-le à chaque fois. L’IA le reçoit dans le rapport (« répétitions : Pompes (tour 3) 8/10 »).</p>
+      <h3>Exercices au chrono libre</h3>
+      <p>Pour un effort sans durée fixe (« courir le plus longtemps possible »), le chrono <b>monte</b> à partir de 0:00. Touchez <b>Terminé ✓</b> quand vous arrêtez : l’app passe à la suite. Si la séance donne un objectif, il s’affiche sous le chrono (« objectif 15:00 ») ; au passage, un bip et la voix « Objectif atteint » vous préviennent, et le chrono continue. La voix peut aussi dire le temps à intervalles réguliers si la séance le demande ; sinon elle reste silencieuse. Le rapport donne le temps tenu (« chrono : Course 12:34/15:00 »).</p>
       <h3>Changer la charge</h3>
       <p>Quand la séance indique une charge (« 12 kg »), elle s’affiche dans une pastille avec un crayon ✎. <b>Touchez-la</b> : une fenêtre s’ouvre, réglez la charge utilisée avec <kbd>−</kbd> et <kbd>+</kbd> (1 kg par appui, maintenez pour aller plus vite), puis <b>Valider ✓</b>. Différente de la charge prévue, elle passe en orange (« charge utilisée · prévue 12 kg »). Aux tours suivants du même exercice, l’app reprend la charge que vous avez choisie. Le rapport note la charge utilisée à chaque passage (« charge : Squat goblet (tour 1) 10/12 kg, … »).</p>
       <h3>Repos</h3>
