@@ -7,8 +7,8 @@
 <link rel="icon" href="/fitpacer/dev/favicon-dev.svg" type="image/svg+xml">
 <title>Manuel FitPacer</title>
 <script>try{var t=localStorage.getItem("fitpacer.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <script type="module" crossorigin src="/fitpacer/dev/assets/manuel-Jt8KM2sz.js"></script>
-  <link rel="modulepreload" crossorigin href="/fitpacer/dev/assets/version-CBip-ril.js">
+  <script type="module" crossorigin src="/fitpacer/dev/assets/manuel-jU5ddAgK.js"></script>
+  <link rel="modulepreload" crossorigin href="/fitpacer/dev/assets/version-P7b7mwob.js">
   <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/version-DUwlkYKb.css">
   <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/manuel-Bax7s6Z4.css">
 <link rel="manifest" href="/fitpacer/dev/manifest.webmanifest"></head>
@@ -83,6 +83,16 @@
         <li><span>Ouvrez le fichier téléchargé, puis <b>Installer</b>. Android peut demander d’autoriser Chrome à installer des applications, et Play Protect d’<b>installer quand même</b> : l’app ne vient pas du Play Store.</span></li>
       </ol>
       <p>L’app ouvre FitPacer en plein écran et se met à jour toute seule. <a href="https://agambier.github.io/apk/fitpacer-dev.apk">fitpacer-dev.apk</a> installe <b>FitPacer DEV</b> (icône marquée « DEV »), la version d’essai des nouveautés.</p>
+      <h3>Sur Android : FitPacer Natif (à l’essai)</h3>
+      <p><b>FitPacer Natif</b> (icône marquée « NATIF ») est une vraie application Android : FitPacer est à l’intérieur, au lieu d’être ouvert dans Chrome. Elle s’installe de la même façon, à côté des autres : <a href="https://agambier.github.io/apk-natif/fitpacer-natif.apk">agambier.github.io/apk-natif/fitpacer-natif.apk</a>.</p>
+      <ul>
+        <li>La séance <b>continue écran éteint ou verrouillé</b> : chrono, voix, bips, vibrations et cardio. Une notification « Séance en cours » le rappelle ; la toucher revient à l’app.</li>
+        <li>La voix est celle d’Android (réglée dans Paramètres › Accessibilité › Synthèse vocale) ; la musique baisse pendant les annonces.</li>
+        <li>Le cardio se reconnecte seul après une coupure, même si le Bluetooth du téléphone a été coupé puis remis.</li>
+        <li>Les vidéos de l’aide marchent aussi sans connexion.</li>
+      </ul>
+      <p>Au premier usage, Android demande : <b>Appareils à proximité</b> (pour le cardio), puis, au premier démarrage d’une séance, <b>les notifications</b> et de <b>laisser l’app s’exécuter en arrière-plan</b>. Acceptez les trois : sans elles, Android peut arrêter la séance écran éteint. Sur un Samsung, vérifiez aussi Paramètres › Applications › FitPacer Natif › Batterie › <b>Non restreinte</b>.</p>
+      <p>Ses mises à jour ne sont pas automatiques : chaque nouvelle version se réinstalle depuis le même lien (rien n’est perdu). Elle a ses propres données : pour y retrouver votre historique, faites <b>Sauvegarder</b> dans l’autre app, puis <b>Restaurer</b> dans FitPacer Natif (voir <a href="#historique">Historique</a>).</p>
       <h3>Sur Android, sans l’app</h3>
       <ol class="steps">
         <li><span>Ouvrez <b>Chrome</b> et allez sur <a href="https://agambier.github.io/fitpacer/" target="_blank" rel="noopener">agambier.github.io/fitpacer</a>.</span></li>
@@ -1133,7 +1143,7 @@ Retour au calme | <span class="p">5:00</span> | 5,5 → 3 km/h par 1 en 3:00 | 0
       <li>la dernière séance collée ;</li>
       <li>le choix des annonces vocales ;</li>
       <li>le thème (sombre ou clair) ;</li>
-      <li>ce qui a déjà été montré : fenêtre de bienvenue, dernière version vue pour « Quoi de neuf ? ».</li>
+      <li>ce qui a déjà été montré : fenêtre de bienvenue, dernière version vue pour « Quoi de neuf ? » ; dans FitPacer Natif, si les autorisations d’arrière-plan ont déjà été demandées.</li>
     </ul>
     <p>Les données du cardio (ceinture ou montre) ne servent qu’à l’affichage et au rapport de la séance en cours.</p>
   </div>
@@ -1146,7 +1156,7 @@ Retour au calme | <span class="p">5:00</span> | 5,5 → 3 km/h par 1 en 3:00 | 0
     <details><summary>Je n’entends pas la voix.</summary><div class="a"><p>Vérifiez que le bouton 🔊 est actif et que le volume « multimédia » du téléphone est monté. La voix utilise la synthèse vocale du téléphone : sur Android, réglez-la dans Paramètres › Accessibilité › Synthèse vocale.</p></div></details>
     <details><summary>J’écoute de la musique : la voix est-elle audible ?</summary><div class="a"><p>Oui : pendant chaque annonce, l’app demande au téléphone de baisser la musique (selon l’app de musique, elle peut aussi se mettre en pause) ; elle revient juste après. Si la musique ne reprend pas seule après une pause, relancez-la dans son app.</p><p>Si la voix ne démarre pas (cela peut arriver sur certains téléphones), l’app répète l’annonce sans baisser la musique, et continue ainsi jusqu’à sa fermeture.</p></div></details>
     <details><summary>Pas de bip au démarrage.</summary><div class="a"><p>Les sons s’activent quand vous touchez « Démarrer la séance » (premiers bips à la fin du compte à rebours de 10 secondes). Si le téléphone est en mode silencieux, les vibrations restent.</p></div></details>
-    <details><summary>L’écran s’est éteint pendant la séance.</summary><div class="a"><p>L’app garde l’écran allumé tant qu’elle est au premier plan. Si vous changez d’app, elle reprend ce réglage à votre retour, et le chrono reste juste.</p></div></details>
+    <details><summary>L’écran s’est éteint pendant la séance.</summary><div class="a"><p>L’app garde l’écran allumé tant qu’elle est au premier plan. Si vous changez d’app, elle reprend ce réglage à votre retour, et le chrono reste juste. Avec <b>FitPacer Natif</b> (voir <a href="#installer">Installer l’app</a>), la séance continue même écran éteint ou verrouillé.</p></div></details>
     <details><summary>Un « ! » orange est apparu en haut de l’écran.</summary><div class="a"><p>C’est un avertissement sur la séance : cardio non connecté, FC max absente… Touchez-le pour le lire. Voir <a href="#avertissements">Le bouton « ! »</a>.</p></div></details>
     <details><summary>La FC affiche « -- ».</summary><div class="a"><p>Le cardio n’envoie plus de mesure depuis quelques secondes. Vérifiez que la ceinture est bien en place, ou que le partage de FC est toujours actif sur la montre. Voir <a href="#montre">Connecter le cardio</a>.</p></div></details>
     <details><summary>« Coller » ne fait rien.</summary><div class="a"><p>Autorisez l’accès au presse-papiers si le navigateur le demande. Sinon, touchez <b>✎</b> (Modifier), puis l’onglet <b>Texte</b> : faites un appui long dans la zone de texte, puis <b>Coller</b>, et validez.</p></div></details>
