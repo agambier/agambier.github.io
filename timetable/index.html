@@ -16,7 +16,7 @@ header { height: clamp(330px, 58svh, 640px); background: url(fond.webp) 42% 22% 
 h1 { margin: 0; }
 h1 img { width: min(84vw, 520px); height: auto; margin: 0 auto; filter: drop-shadow(0 3px 6px #0006); }
 header p { margin: 6px 0 0; color: #ffdb80; font: italic 700 clamp(21px, 5.4vw, 30px)/1.2 "Open Sans", "Noto Sans", system-ui, sans-serif; text-shadow: 0 0 3px var(--green), 0 0 3px var(--green), 0 0 5px var(--green), 0 1px 8px var(--green); }
-main { position: relative; width: min(100% - 28px, 620px); margin: -76px auto 0; padding: 22px; background: #f3e8cd url(papier.webp); border: 3px solid #4a3520; outline: 1px solid var(--brass); outline-offset: -8px; border-radius: 16px; box-shadow: 0 8px 24px #0007; }
+main { position: relative; width: min(100% - 28px, 620px); margin: -76px auto 32px; padding: 22px; background: #f3e8cd url(papier.webp); border: 3px solid #4a3520; outline: 1px solid var(--brass); outline-offset: -8px; border-radius: 16px; box-shadow: 0 8px 24px #0007; }
 .version { display: flex; gap: 16px; align-items: center; }
 .version img { width: 76px; border-radius: 18px; }
 h2 { margin: 0; color: var(--green); font-size: 25px; line-height: 1.2; }
@@ -33,8 +33,6 @@ button:focus-visible { outline: 3px solid #2b2117; outline-offset: 3px; }
 ol { margin: 22px 0 0; padding: 18px 0 0 22px; border-top: 1px solid var(--brass); }
 li { margin: 6px 0; padding-left: 4px; }
 li::marker { color: var(--green); font-weight: 700; }
-section { width: min(100% - 28px, 1080px); margin: 28px auto 0; padding-bottom: 36px; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
-section img { width: 100%; aspect-ratio: 2; object-fit: cover; border: 3px solid var(--brass); border-radius: 14px; }
 </style>
 </head>
 <body>
@@ -57,10 +55,6 @@ section img { width: 100%; aspect-ratio: 2; object-fit: cover; border: 3px solid
 <li>Touchez « Installer ». Vos parties sont conservées.</li>
 </ol>
 </main>
-<section>
-<img src="ville.webp" width="960" height="480" alt="Une ville du jeu, avec ses immeubles et ses toits de tuiles" loading="lazy">
-<img src="campagne.webp" width="960" height="480" alt="Une gare du jeu à la campagne, entre les champs et la ville" loading="lazy">
-</section>
 <script>
 {
   const $ = (id) => document.getElementById(id);
