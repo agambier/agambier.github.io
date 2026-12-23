@@ -1,16 +1,16 @@
 {
-  "versionCode": 142,
-  "versionName": "b142",
+  "versionCode": 143,
+  "versionName": "b143",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/142/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/142/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/142/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/142/part-03"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/143/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/143/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/143/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/143/part-03"
   ],
-  "size": 149228902,
-  "sha256": "6f8aa374dd01bd55ded89cc5df9b8c974a449609b094208e8ece8f1087ef283b",
+  "size": 149326888,
+  "sha256": "8d7534272e53d938bca03851716d855e8b6fac78d3df9fc6da97e2fd2910ee2a",
   "notes": {
-    "fr": "Aiguillages des gares sans angle ; quais droits le long des voies ; ballast continu devant les tunnels ; nouvelle icône",
-    "en": "No more kink at station switches; platforms straight along their tracks; unbroken ballast at tunnel mouths; new icon"
+    "fr": "Les noms des villes se voient toujours, une destination touchée se montre sur la carte, et un petit train accompagne la création de la carte.",
+    "en": "Town names always stay visible, a touched destination is shown on the map, and a little train runs while the map is made."
   }
 }
