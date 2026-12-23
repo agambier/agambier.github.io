@@ -1,0 +1,16 @@
+{
+  "versionCode": 141,
+  "versionName": "b141",
+  "parts": [
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-03"
+  ],
+  "size": 149285498,
+  "sha256": "0955eb8d902f7f2e11e6e1639a253bd4a3f4fd8b342be0bb8124d5294ab1ad4f",
+  "notes": {
+    "fr": "Mise à jour depuis le jeu ; entrées de tunnel redessinées.",
+    "en": "Updates from the game; new tunnel portals."
+  }
+}

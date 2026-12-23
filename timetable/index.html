@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Timetable</title>
+<style>
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #1f4d3b; color: #2b2117; font: 18px/1.5 system-ui, sans-serif; }
+main { background: #faf2de; border: 3px solid #b8872b; border-radius: 16px; padding: 28px; margin: 16px; max-width: 26rem; text-align: center; }
+h1 { margin: 0 0 8px; }
+a { display: block; margin: 20px 0; padding: 16px; border-radius: 12px; background: #1f4d3b; color: #faf2de; text-decoration: none; font-weight: 700; }
+small { color: #61503d; }
+</style>
+</head>
+<body>
+<main>
+<h1>Timetable</h1>
+<p>Version de test 141 pour Android</p>
+<a href="#" id="get">Télécharger l'APK (149 Mo)</a>
+<small>Les versions suivantes sont proposées dans le jeu, au démarrage.</small>
+</main>
+<script>
+// GitHub sert 100 Mo au plus par fichier : l'APK est en morceaux, réunis ici.
+const parts = ["https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-00", "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-01", "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-02", "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-03"], link = document.getElementById("get");
+link.onclick = async (event) => {
+  if (link.download) return;
+  event.preventDefault();
+  if (link.dataset.busy) return;
+  link.dataset.busy = "1";
+  try {
+    const blobs = [];
+    for (const [i, part] of parts.entries()) {
+      link.textContent = `Téléchargement… ${i + 1} sur ${parts.length}`;
+      const answer = await fetch(part);
+      if (!answer.ok) throw new Error(answer.status);
+      blobs.push(await answer.blob());
+    }
+    link.href = URL.createObjectURL(new Blob(blobs, { type: "application/vnd.android.package-archive" }));
+    link.download = "timetable-141.apk";
+    link.textContent = "Enregistrer l'APK";
+    link.click();
+  } catch {
+    link.textContent = "Échec, touchez pour réessayer";
+  }
+  delete link.dataset.busy;
+};
+</script>
+</body>
+</html>
