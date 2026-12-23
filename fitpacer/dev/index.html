@@ -9,10 +9,10 @@
 <link rel="apple-touch-icon" href="/fitpacer/dev/apple-touch-icon-dev.png">
 <title>FitPacer</title>
 <script>try{var t=localStorage.getItem("fitpacer.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <script type="module" crossorigin src="/fitpacer/dev/assets/main-Ckbg1pXK.js"></script>
-  <link rel="modulepreload" crossorigin href="/fitpacer/dev/assets/version-Bvd6UZrc.js">
+  <script type="module" crossorigin src="/fitpacer/dev/assets/main-BBxwAZP8.js"></script>
+  <link rel="modulepreload" crossorigin href="/fitpacer/dev/assets/version-Dov4Acoq.js">
   <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/version-DUwlkYKb.css">
-  <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/main-DTWCEf99.css">
+  <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/main-DiMLsu5c.css">
 <link rel="manifest" href="/fitpacer/dev/manifest.webmanifest"></head>
 <body>
 <header class="top">
@@ -540,6 +540,13 @@
     <button class="primary" id="confirmYes" type="button"></button>
     <button class="ghost" id="confirmNo" type="button"></button>
   </div>
+</dialog>
+<!-- Native app: « Mettre à jour l'app » downloads the new APK, then Android's installer opens. -->
+<dialog class="dialog" id="updDlg" aria-labelledby="updDlgQ">
+  <p class="dq" id="updDlgQ"></p>
+  <p class="dsub" id="updDlgSub"></p>
+  <progress class="updBar" id="updBar" max="100"></progress>
+  <div class="dbtns"><button class="ghost" id="updCancel" type="button">Annuler</button></div>
 </dialog>
 </body>
 </html>
