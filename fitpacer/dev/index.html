@@ -9,10 +9,10 @@
 <link rel="apple-touch-icon" href="/fitpacer/dev/apple-touch-icon-dev.png">
 <title>FitPacer</title>
 <script>try{var t=localStorage.getItem("fitpacer.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <script type="module" crossorigin src="/fitpacer/dev/assets/main-DoqeRGl2.js"></script>
-  <link rel="modulepreload" crossorigin href="/fitpacer/dev/assets/version-D7-TGCGA.js">
+  <script type="module" crossorigin src="/fitpacer/dev/assets/main-B712yMcR.js"></script>
+  <link rel="modulepreload" crossorigin href="/fitpacer/dev/assets/version-2zvvaJP5.js">
   <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/version-DUwlkYKb.css">
-  <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/main-C7A0Z_a-.css">
+  <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/main-BNvRW6Bk.css">
 <link rel="manifest" href="/fitpacer/dev/manifest.webmanifest"></head>
 <body>
 <header class="top">
@@ -121,7 +121,8 @@
       <ul id="prepList"></ul>
     </div>
     <button class="detBtn" id="detBtn" type="button"><span>Déroulé de la séance<span class="c" id="detCount"></span></span><span class="ch" aria-hidden="true">›</span></button>
-    <button class="primary" id="startBtn" type="button">Démarrer la séance</button>
+    <!-- Always visible at the bottom of the screen (v26.12.04, decision of 23/12/2026). -->
+    <div class="startBar"><button class="primary" id="startBtn" type="button">Démarrer la séance</button></div>
     </div>
   </section>
 
