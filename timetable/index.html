@@ -2,49 +2,123 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<title>Timetable</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Timetable</title>
+<meta name="theme-color" content="#1f4d3b">
+<link rel="icon" href="icone.png">
 <style>
-body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #1f4d3b; color: #2b2117; font: 18px/1.5 system-ui, sans-serif; }
-main { background: #faf2de; border: 3px solid #b8872b; border-radius: 16px; padding: 28px; margin: 16px; max-width: 26rem; text-align: center; }
-h1 { margin: 0 0 8px; }
-a { display: block; margin: 20px 0; padding: 16px; border-radius: 12px; background: #1f4d3b; color: #faf2de; text-decoration: none; font-weight: 700; }
-small { color: #61503d; }
+:root { color-scheme: light; --green: #1f4d3b; --brass: #b8872b; --cream: #faf2de; --ink: #2b2117; }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--green); color: var(--ink); font: 17px/1.5 "Open Sans", "Noto Sans", system-ui, sans-serif; overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+header { height: clamp(330px, 58svh, 640px); background: url(fond.webp) 42% 22% / cover; padding: clamp(28px, 6svh, 64px) 20px 0; text-align: center; }
+h1 { margin: 0; }
+h1 img { width: min(84vw, 520px); height: auto; margin: 0 auto; filter: drop-shadow(0 3px 6px #0006); }
+header p { margin: 6px 0 0; color: #ffdb80; font: italic 700 clamp(21px, 5.4vw, 30px)/1.2 "Open Sans", "Noto Sans", system-ui, sans-serif; text-shadow: 0 0 3px var(--green), 0 0 3px var(--green), 0 0 5px var(--green), 0 1px 8px var(--green); }
+main { position: relative; width: min(100% - 28px, 620px); margin: -76px auto 0; padding: 22px; background: #f3e8cd url(papier.webp); border: 3px solid #4a3520; outline: 1px solid var(--brass); outline-offset: -8px; border-radius: 16px; box-shadow: 0 8px 24px #0007; }
+.version { display: flex; gap: 16px; align-items: center; }
+.version img { width: 76px; border-radius: 18px; }
+h2 { margin: 0; color: var(--green); font-size: 25px; line-height: 1.2; }
+.version p { margin: 2px 0 0; color: #61503d; }
+#notes { margin: 16px 0; }
+button { display: block; width: 100%; min-height: 66px; padding: 12px; border: 3px solid var(--brass); border-radius: 14px; background: linear-gradient(#2a6a50, #1b4736); color: var(--cream); font: 700 21px/1.25 inherit; font-family: inherit; font-size: 21px; font-weight: 700; cursor: pointer; box-shadow: 0 3px 6px #0005; }
+button:active { background: #173d2e; }
+button:focus-visible { outline: 3px solid #2b2117; outline-offset: 3px; }
+#track { height: 18px; margin-bottom: 8px; border: 2px solid #4a3520; border-radius: 10px; background: #fffaf0; overflow: hidden; }
+#bar { height: 100%; width: 0; background: var(--green); }
+#state { margin: 12px 0 0; text-align: center; font-weight: 600; font-variant-numeric: tabular-nums; }
+#state:empty { display: none; }
+[hidden] { display: none !important; }
+ol { margin: 22px 0 0; padding: 18px 0 0 22px; border-top: 1px solid var(--brass); }
+li { margin: 6px 0; padding-left: 4px; }
+li::marker { color: var(--green); font-weight: 700; }
+section { width: min(100% - 28px, 1080px); margin: 28px auto 0; padding-bottom: 36px; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+section img { width: 100%; aspect-ratio: 2; object-fit: cover; border: 3px solid var(--brass); border-radius: 14px; }
 </style>
 </head>
 <body>
+<header>
+<h1><img src="titre.webp" width="601" height="91" alt="Timetable"></h1>
+<p>Les âges du transport</p>
+</header>
 <main>
-<h1>Timetable</h1>
-<p>Version de test 141 pour Android</p>
-<a href="#" id="get">Télécharger l'APK (149 Mo)</a>
-<small>Les versions suivantes sont proposées dans le jeu, au démarrage.</small>
+<div class="version">
+<img src="icone.png" width="192" height="192" alt="">
+<div><h2 id="name">Version de test</h2><p id="size">Pour Android</p></div>
+</div>
+<p id="notes" hidden></p>
+<div id="track" hidden><div id="bar"></div></div>
+<button id="get" type="button">Télécharger le jeu</button>
+<p id="state" role="status"></p>
+<ol>
+<li>Téléchargez le jeu, puis ouvrez le fichier reçu.</li>
+<li>Si Android le demande, autorisez votre navigateur à installer des applications.</li>
+<li>Touchez « Installer ». Vos parties sont conservées.</li>
+</ol>
 </main>
+<section>
+<img src="ville.webp" width="960" height="480" alt="Une ville du jeu, avec ses immeubles et ses toits de tuiles" loading="lazy">
+<img src="campagne.webp" width="960" height="480" alt="Une gare du jeu à la campagne, entre les champs et la ville" loading="lazy">
+</section>
 <script>
-// GitHub sert 100 Mo au plus par fichier : l'APK est en morceaux, réunis ici.
-const parts = ["https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-00", "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-01", "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-02", "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-03"], link = document.getElementById("get");
-link.onclick = async (event) => {
-  if (link.download) return;
-  event.preventDefault();
-  if (link.dataset.busy) return;
-  link.dataset.busy = "1";
-  try {
-    const blobs = [];
-    for (const [i, part] of parts.entries()) {
-      link.textContent = `Téléchargement… ${i + 1} sur ${parts.length}`;
-      const answer = await fetch(part);
-      if (!answer.ok) throw new Error(answer.status);
-      blobs.push(await answer.blob());
-    }
-    link.href = URL.createObjectURL(new Blob(blobs, { type: "application/vnd.android.package-archive" }));
-    link.download = "timetable-141.apk";
-    link.textContent = "Enregistrer l'APK";
+{
+  const $ = (id) => document.getElementById(id);
+  const mb = (bytes) => Math.round(bytes / 1e6);
+  const read = async () => {
+    const answer = await fetch("version.json?t=" + Date.now());
+    if (!answer.ok) throw new Error(answer.status);
+    const info = await answer.json();
+    $("name").textContent = `Version ${info.versionCode}`;
+    $("size").textContent = `Pour Android, ${mb(info.size)} Mo`;
+    $("notes").textContent = info.notes?.fr ? `Nouveautés : ${info.notes.fr}` : "";
+    $("notes").hidden = !info.notes?.fr;
+    return info;
+  };
+  let file = null;
+  const save = () => {
+    const link = document.createElement("a");
+    link.href = file.address;
+    link.download = file.name;
     link.click();
-  } catch {
-    link.textContent = "Échec, touchez pour réessayer";
-  }
-  delete link.dataset.busy;
-};
+    $("state").textContent = `Terminé. Ouvrez ${file.name} pour l'installer.`;
+  };
+  $("get").onclick = async () => {
+    if (file) return save();
+    $("get").hidden = true;
+    $("track").hidden = false;
+    $("bar").style.width = "0";
+    $("state").textContent = "Téléchargement…";
+    try {
+      const info = await read();
+      const chunks = [];
+      let received = 0;
+      // GitHub sert 100 Mo au plus par fichier : le jeu est en plusieurs morceaux, réunis ici sans que cela se voie.
+      for (const part of info.parts) {
+        const answer = await fetch(part);
+        if (!answer.ok) throw new Error(answer.status);
+        const reader = answer.body.getReader();
+        for (let step; !(step = await reader.read()).done;) {
+          chunks.push(step.value);
+          received += step.value.length;
+          $("bar").style.width = `${Math.min(100, received / info.size * 100)}%`;
+          $("state").textContent = `${mb(received)} Mo sur ${mb(info.size)}`;
+        }
+      }
+      if (received !== info.size) throw new Error("size");
+      const blob = new Blob(chunks, { type: "application/vnd.android.package-archive" });
+      file = { address: URL.createObjectURL(blob), name: `timetable-${info.versionCode}.apk` };
+      $("get").textContent = "Enregistrer de nouveau";
+      save();
+    } catch {
+      $("get").textContent = "Réessayer";
+      $("state").textContent = "Le téléchargement s'est interrompu. Vérifiez votre connexion.";
+    }
+    $("track").hidden = true;
+    $("get").hidden = false;
+  };
+  read().catch(() => {});
+}
 </script>
 </body>
 </html>
