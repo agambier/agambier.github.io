@@ -1,16 +1,16 @@
 {
-  "versionCode": 141,
-  "versionName": "b141",
+  "versionCode": 142,
+  "versionName": "b142",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/141/part-03"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/142/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/142/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/142/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/142/part-03"
   ],
-  "size": 149285498,
-  "sha256": "0955eb8d902f7f2e11e6e1639a253bd4a3f4fd8b342be0bb8124d5294ab1ad4f",
+  "size": 149228902,
+  "sha256": "6f8aa374dd01bd55ded89cc5df9b8c974a449609b094208e8ece8f1087ef283b",
   "notes": {
-    "fr": "Mise à jour depuis le jeu ; entrées de tunnel redessinées.",
-    "en": "Updates from the game; new tunnel portals."
+    "fr": "Aiguillages des gares sans angle ; quais droits le long des voies ; ballast continu devant les tunnels ; nouvelle icône",
+    "en": "No more kink at station switches; platforms straight along their tracks; unbroken ballast at tunnel mouths; new icon"
   }
 }
