@@ -9,10 +9,10 @@
 <link rel="apple-touch-icon" href="/fitpacer/dev/apple-touch-icon-dev.png">
 <title>FitPacer</title>
 <script>try{var t=localStorage.getItem("fitpacer.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <script type="module" crossorigin src="/fitpacer/dev/assets/main-qdamVTUn.js"></script>
-  <link rel="modulepreload" crossorigin href="/fitpacer/dev/assets/version-DQj-A5jv.js">
+  <script type="module" crossorigin src="/fitpacer/dev/assets/main-DoqeRGl2.js"></script>
+  <link rel="modulepreload" crossorigin href="/fitpacer/dev/assets/version-D7-TGCGA.js">
   <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/version-DUwlkYKb.css">
-  <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/main-0_duwvry.css">
+  <link rel="stylesheet" crossorigin href="/fitpacer/dev/assets/main-C7A0Z_a-.css">
 <link rel="manifest" href="/fitpacer/dev/manifest.webmanifest"></head>
 <body>
 <header class="top">
@@ -241,18 +241,17 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg>
       <div><div class="n" id="repName"></div><div class="m">Ligne de journal + détail des étapes + FC · prêt</div></div>
     </div>
-    <!-- Bar of the report (v26.12.04, decision of 23/12/2026): stays at the bottom of the screen while the page
-         scrolls, until its place under the report file. « Garder dans l’historique » (decision of 23/11/2026):
+    <button class="viewBtn" id="viewBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Visualiser le rapport</button>
+    <p class="help">Envoyez le fichier à l’IA avec le fichier .fit de la montre.</p>
+    <p class="help keepHelp" id="keepHelp"></p>
+    <button class="primary" id="againBtn" type="button">Revenir au programme</button>
+    <!-- Bar of the report (v26.12.04, decision of 23/12/2026): always at the bottom of the screen (last in the page). « Garder dans l’historique » (decision of 23/11/2026):
          kept on this phone only. -->
     <div class="doneBar" id="doneBar">
       <button class="strong" id="shareBtn" type="button"><span class="lb">Envoyer à l’IA</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></button>
       <button id="downloadBtn" type="button" aria-label="Télécharger le rapport" title="Télécharger"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10l5 5 5-5M4.5 20.5h15"/></svg><span class="lb">Télécharger</span></button>
       <button class="keepBtn" id="keepBtn" type="button" aria-pressed="false"></button>
     </div>
-    <button class="viewBtn" id="viewBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Visualiser le rapport</button>
-    <p class="help">Envoyez le fichier à l’IA avec le fichier .fit de la montre.</p>
-    <p class="help keepHelp" id="keepHelp"></p>
-    <button class="primary" id="againBtn" type="button">Revenir au programme</button>
   </section>
 </main>
 <!-- Session warnings ("!" button in the header): no watch, no HR max… Tap outside, ✕ or Esc closes it. -->
