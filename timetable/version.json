@@ -1,16 +1,24 @@
 {
-  "versionCode": 149,
-  "versionName": "b149",
+  "versionCode": 150,
+  "versionName": "b150",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/149/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/149/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/149/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/149/part-03"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/150/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/150/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/150/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/150/part-03"
   ],
-  "size": 150721002,
-  "sha256": "4453511264ad27f70b092df05470bb976272831a9b3b03ef27ca872dabb88981",
+  "size": 150725172,
+  "sha256": "145ba094f3c246921e5ada5bcbf07d4ee6b6564bc4655615bd6bc7697eff6a7b",
+  "linux": {
+    "parts": [
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/150/deb-00",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/150/deb-01"
+    ],
+    "size": 77552092,
+    "sha256": "56f880b7981f444d658ad0003765e55a3b8478afe8abcb2bd27b4354a728397a"
+  },
   "notes": {
-    "fr": "Des icônes bien nettes. Tirer une voie sur un quai l'y raccorde, et un tracé refusé dit la vraie raison. Les villes comptent les voyageurs qui partent « autrement » au lieu de la voiture.",
-    "en": "Crisp icons. Dragging a track onto a platform connects it, and a refused track gives the real reason. Towns count travellers going \"another way\" instead of by car."
+    "fr": "Une fenêtre montre la progression quand vous reprenez une partie. Sous Linux, le jeu se met maintenant à jour tout seul, comme sur le téléphone.",
+    "en": "A window shows the progress when you resume a game. On Linux, the game now updates itself, as on the phone."
   }
 }

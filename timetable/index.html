@@ -31,6 +31,9 @@ button:focus-visible { outline: 3px solid #2b2117; outline-offset: 3px; }
 #bar { height: 100%; width: 0; background: var(--green); }
 #state { margin: 12px 0 0; text-align: center; font-weight: 600; font-variant-numeric: tabular-nums; }
 #state:empty { display: none; }
+#other { margin: 14px 0 0; text-align: center; }
+#other a { color: var(--green); font-weight: 700; }
+code { overflow-wrap: anywhere; }
 [hidden] { display: none !important; }
 ol { margin: 22px 0 0; padding: 18px 0 0 22px; border-top: 1px solid var(--brass); }
 li { margin: 6px 0; padding-left: 4px; }
@@ -51,7 +54,12 @@ li::marker { color: var(--green); font-weight: 700; }
 <div id="track" hidden><div id="bar"></div></div>
 <button id="get" type="button">Télécharger le jeu</button>
 <p id="state" role="status"></p>
-<ol>
+<p id="other" hidden><a href="#linux"></a></p>
+<ol id="steps-linux" hidden>
+<li>Téléchargez le jeu, puis ouvrez le fichier reçu et choisissez « Installer ». Votre mot de passe est demandé.</li>
+<li>Le jeu est ensuite dans le menu des applications (Linux Mint, Ubuntu ou Debian). Il proposera lui-même les prochaines versions.</li>
+</ol>
+<ol id="steps-android">
 <li>Téléchargez le jeu, puis ouvrez le fichier reçu.</li>
 <li>Si Android le demande, autorisez votre navigateur à installer des applications.</li>
 <li>Touchez « Installer ». Vos parties sont conservées.</li>
@@ -61,12 +69,22 @@ li::marker { color: var(--green); font-weight: 700; }
 {
   const $ = (id) => document.getElementById(id);
   const mb = (bytes) => Math.round(bytes / 1e6);
+  // Le système de l'appareil, sauf si l'adresse en demande un (#linux, #android).
+  const wanted = () => location.hash === "#linux" || (location.hash !== "#android" && /Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent));
+  let linux = wanted();
+  onhashchange = () => location.reload();
   const read = async () => {
     const answer = await fetch("version.json?t=" + Date.now());
     if (!answer.ok) throw new Error(answer.status);
     const info = await answer.json();
+    if (linux && !info.linux) linux = false;
     $("name").textContent = `Version ${info.versionCode}`;
-    $("size").textContent = `Pour Android, ${mb(info.size)} Mo`;
+    $("size").textContent = `Pour ${linux ? "Linux" : "Android"}, ${mb((linux ? info.linux : info).size)} Mo`;
+    $("steps-linux").hidden = !linux;
+    $("steps-android").hidden = linux;
+    $("other").hidden = !info.linux;
+    $("other").firstChild.textContent = linux ? "Télécharger plutôt pour Android" : "Télécharger plutôt pour Linux";
+    $("other").firstChild.hash = linux ? "android" : "linux";
     $("notes").textContent = info.notes?.fr ? `Nouveautés : ${info.notes.fr}` : "";
     $("notes").hidden = !info.notes?.fr;
     return info;
@@ -87,23 +105,24 @@ li::marker { color: var(--green); font-weight: 700; }
     $("state").textContent = "Téléchargement…";
     try {
       const info = await read();
+      const wantedFile = linux ? info.linux : info;
       const chunks = [];
       let received = 0;
       // GitHub sert 100 Mo au plus par fichier : le jeu est en plusieurs morceaux, réunis ici sans que cela se voie.
-      for (const part of info.parts) {
+      for (const part of wantedFile.parts) {
         const answer = await fetch(part);
         if (!answer.ok) throw new Error(answer.status);
         const reader = answer.body.getReader();
         for (let step; !(step = await reader.read()).done;) {
           chunks.push(step.value);
           received += step.value.length;
-          $("bar").style.width = `${Math.min(100, received / info.size * 100)}%`;
-          $("state").textContent = `${mb(received)} Mo sur ${mb(info.size)}`;
+          $("bar").style.width = `${Math.min(100, received / wantedFile.size * 100)}%`;
+          $("state").textContent = `${mb(received)} Mo sur ${mb(wantedFile.size)}`;
         }
       }
-      if (received !== info.size) throw new Error("size");
-      const blob = new Blob(chunks, { type: "application/vnd.android.package-archive" });
-      file = { address: URL.createObjectURL(blob), name: `timetable-${info.versionCode}.apk` };
+      if (received !== wantedFile.size) throw new Error("size");
+      const blob = new Blob(chunks, { type: linux ? "application/vnd.debian.binary-package" : "application/vnd.android.package-archive" });
+      file = { address: URL.createObjectURL(blob), name: `timetable-${info.versionCode}.${linux ? "deb" : "apk"}` };
       $("get").textContent = "Enregistrer de nouveau";
       save();
     } catch {
