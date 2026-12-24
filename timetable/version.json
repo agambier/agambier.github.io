@@ -1,16 +1,16 @@
 {
-  "versionCode": 147,
-  "versionName": "b147",
+  "versionCode": 148,
+  "versionName": "b148",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/147/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/147/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/147/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/147/part-03"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/148/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/148/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/148/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/148/part-03"
   ],
-  "size": 149544961,
-  "sha256": "de9c0a04e0974c13b2eac4903127a1e2a0a4e5321245a1e90108792059867608",
+  "size": 149590280,
+  "sha256": "bbea0e205b2e047d598acdae8edd126aaab25c185059f307fe6bed79b4bb63ad",
   "notes": {
-    "fr": "Entrées de tunnel réparées, bouton d'alerte tout neuf, toujours assez de villes, et des voyages entre villes plus crédibles.",
-    "en": "Tunnel entrances repaired, a brand new alert button, always enough towns, and more believable trips between towns."
+    "fr": "Des voyageurs bien moins nombreux et plus crédibles, une fiche de ville plus claire, des trains qui gardent leur couleur.",
+    "en": "Far fewer, more believable passengers, a clearer town page, and trains that keep their colour."
   }
 }
