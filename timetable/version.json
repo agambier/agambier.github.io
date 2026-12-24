@@ -1,24 +1,24 @@
 {
-  "versionCode": 150,
-  "versionName": "b150",
+  "versionCode": 151,
+  "versionName": "b151",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/150/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/150/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/150/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/150/part-03"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/151/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/151/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/151/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/151/part-03"
   ],
-  "size": 150725172,
-  "sha256": "145ba094f3c246921e5ada5bcbf07d4ee6b6564bc4655615bd6bc7697eff6a7b",
+  "size": 150577040,
+  "sha256": "e872e2f996cc72a77bec0da7297fd15cfbeb24f46d91d4d1d214968c7d92b684",
   "linux": {
     "parts": [
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/150/deb-00",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/150/deb-01"
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/151/deb-00",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/151/deb-01"
     ],
-    "size": 77552092,
-    "sha256": "56f880b7981f444d658ad0003765e55a3b8478afe8abcb2bd27b4354a728397a"
+    "size": 77415936,
+    "sha256": "5f40d88f9f30ab551ea67b30c6b0f8acc6174e104f5a06cf3887a25b22d2e9f5"
   },
   "notes": {
-    "fr": "Une fenêtre montre la progression quand vous reprenez une partie. Sous Linux, le jeu se met maintenant à jour tout seul, comme sur le téléphone.",
-    "en": "A window shows the progress when you resume a game. On Linux, the game now updates itself, as on the phone."
+    "fr": "Ouvrez la fiche d'une ville : ses quartiers se colorent selon la marche jusqu'à la gare. Le bouton longue-vue et ses traits disparaissent ; les finances s'ouvrent en touchant votre argent, en haut.",
+    "en": "Open the page of a town: its districts take a colour by the walk to the station. The spyglass button and its lines are gone; the finances open with a tap on your money, at the top."
   }
 }
