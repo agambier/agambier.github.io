@@ -1,16 +1,16 @@
 {
-  "versionCode": 144,
-  "versionName": "b144",
+  "versionCode": 145,
+  "versionName": "b145",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/144/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/144/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/144/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/144/part-03"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/145/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/145/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/145/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/145/part-03"
   ],
-  "size": 149326888,
-  "sha256": "774d572c1899ed38ab19475f1fb866c734eb2ec27d4899a4aabeca0431be9915",
+  "size": 149540656,
+  "sha256": "628b1a9e31346359b68ebd93ea9c582dacf61507cd17afd2f96313e5b8dfdbbb",
   "notes": {
-    "fr": "La graine de la carte est rangée dans les options avancées. Les noms des villes se voient toujours et une destination touchée se montre sur la carte.",
-    "en": "The map seed moved to the advanced options. Town names always stay visible and a touched destination is shown on the map."
+    "fr": "De vraies montagnes avec des vallées et des plaines pour les nouvelles cartes « Montagneux ». Double appui sur Retour pour quitter ou revenir au menu, un train pendant la création de la carte, menus plus simples.",
+    "en": "Real mountains with valleys and plains on new “Mountainous” maps. Double press Back to quit or return to the menu, a train while the map is being created, simpler menus."
   }
 }
