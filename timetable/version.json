@@ -1,16 +1,16 @@
 {
-  "versionCode": 146,
-  "versionName": "b146",
+  "versionCode": 147,
+  "versionName": "b147",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/146/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/146/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/146/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/146/part-03"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/147/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/147/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/147/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/147/part-03"
   ],
-  "size": 149540796,
-  "sha256": "68937bc78209d9ece9c244f07543b79f733ae3a0bbee61be83877617c5239ed0",
+  "size": 149544961,
+  "sha256": "de9c0a04e0974c13b2eac4903127a1e2a0a4e5321245a1e90108792059867608",
   "notes": {
-    "fr": "Bouton Retour : un appui ne compte plus pour deux. Création de la carte : 100 % quand le dernier wagon disparaît. Montre et pièce plus petites, sans leur rond.",
-    "en": "Back button: one press no longer counts as two. Map creation: 100% when the last wagon is out of sight. Smaller watch and coin, without their disc."
+    "fr": "Entrées de tunnel réparées, bouton d'alerte tout neuf, toujours assez de villes, et des voyages entre villes plus crédibles.",
+    "en": "Tunnel entrances repaired, a brand new alert button, always enough towns, and more believable trips between towns."
   }
 }
