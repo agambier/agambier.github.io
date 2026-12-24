@@ -1,24 +1,24 @@
 {
-  "versionCode": 153,
-  "versionName": "b153",
+  "versionCode": 154,
+  "versionName": "b154",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/153/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/153/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/153/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/153/part-03"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/154/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/154/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/154/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/154/part-03"
   ],
-  "size": 156078904,
-  "sha256": "77713ce85ec93b0398701b9c84d280e3f913741335f7c13483046c18fbb27834",
+  "size": 163652977,
+  "sha256": "296d6e438764c5e37aa1f9d1ddb0305367099e6dacd654d6930858f41278850b",
   "linux": {
     "parts": [
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/153/deb-00",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/153/deb-01"
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/154/deb-00",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/154/deb-01"
     ],
-    "size": 82712212,
-    "sha256": "12432d83b16ee2fa4176e07a371bab375723cbf8c0d1dad7b8f170d57b9edcb9"
+    "size": 88394400,
+    "sha256": "5cfc0228558eda924d2a88a226f7c939d36ea8d0e62eb1967e0210f65fe27a85"
   },
   "notes": {
-    "fr": "Tous les trains sont redessinés, bien plus détaillés. On peut zoomer un peu plus près, et les animations s'arrêtent vues de loin.",
-    "en": "All the trains are redrawn, with far more detail. You can zoom in a little closer, and animations stop when seen from afar."
+    "fr": "Bâtiments refaits en détail (maisons, boutiques, immeubles, église, ferme, gares, dépôt), fenêtres qui s'allument la nuit, personnages et animaux qui marchent pour de vrai.",
+    "en": "Buildings redone in detail (houses, shops, apartment blocks, church, farm, stations, engine shed), windows lit at night, people and animals that really walk."
   }
 }
