@@ -1,24 +1,25 @@
 {
-  "versionCode": 154,
-  "versionName": "b154",
+  "versionCode": 155,
+  "versionName": "b155",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/154/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/154/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/154/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/154/part-03"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/155/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/155/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/155/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/155/part-03"
   ],
-  "size": 163652977,
-  "sha256": "296d6e438764c5e37aa1f9d1ddb0305367099e6dacd654d6930858f41278850b",
+  "size": 171761308,
+  "sha256": "5b3396a797e68f7d9d4fd119553b3b0f406742a55d9a0280b91cfcb4b212f604",
   "linux": {
     "parts": [
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/154/deb-00",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/154/deb-01"
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/155/deb-00",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/155/deb-01",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/155/deb-02"
     ],
-    "size": 88394400,
-    "sha256": "5cfc0228558eda924d2a88a226f7c939d36ea8d0e62eb1967e0210f65fe27a85"
+    "size": 96137108,
+    "sha256": "c216a4a07b032ab9bbae36e97967c33cfc4e090cee72ea70313135e7bb2b4f58"
   },
   "notes": {
-    "fr": "Bâtiments refaits en détail (maisons, boutiques, immeubles, église, ferme, gares, dépôt), fenêtres qui s'allument la nuit, personnages et animaux qui marchent pour de vrai.",
-    "en": "Buildings redone in detail (houses, shops, apartment blocks, church, farm, stations, engine shed), windows lit at night, people and animals that really walk."
+    "fr": "Le jeu a du son : chaque locomotive a sa voix, les villes, villages, fermes et la campagne ont leur ambiance. Zoomez pour mieux entendre ; volumes dans les Paramètres. Nouvelle boutique pour composer et acheter ses trains, wagons différents, mer autour de la carte, zoom plus proche.",
+    "en": "The game has sound: each locomotive has its own voice, and cities, villages, farms and the countryside have their own ambience. Zoom in to hear them better; volumes are in Settings. New shop to compose and buy trains, different coaches, sea around the map, closer zoom."
   }
 }
