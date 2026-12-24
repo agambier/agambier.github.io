@@ -1,24 +1,24 @@
 {
-  "versionCode": 152,
-  "versionName": "b152",
+  "versionCode": 153,
+  "versionName": "b153",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/152/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/152/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/152/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/152/part-03"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/153/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/153/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/153/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/153/part-03"
   ],
-  "size": 150598386,
-  "sha256": "9f808d67607fd4a9f992527a833664473bc03208b28849afc57fd908ee2cfe4a",
+  "size": 156078904,
+  "sha256": "77713ce85ec93b0398701b9c84d280e3f913741335f7c13483046c18fbb27834",
   "linux": {
     "parts": [
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/152/deb-00",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/152/deb-01"
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/153/deb-00",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/153/deb-01"
     ],
-    "size": 77449136,
-    "sha256": "4591b25f9b202174a345b5410216bed24d7bf2dbe3d498955956636ed2978bf8"
+    "size": 82712212,
+    "sha256": "12432d83b16ee2fa4176e07a371bab375723cbf8c0d1dad7b8f170d57b9edcb9"
   },
   "notes": {
-    "fr": "Touchez une gare pour la relier à une autre : le jeu propose la voie, puis la ligne et son train. Les arrêts d'une ligne se modifient, une voie se raccorde à toute gare, et les quartiers desservis s'affichent avant de payer une gare.",
-    "en": "Tap a station to link it to another one: the game offers the track, then the line and its train. The stops of a line can be changed, a track joins any station, and the areas served are shown before you pay for a station."
+    "fr": "Tous les trains sont redessinés, bien plus détaillés. On peut zoomer un peu plus près, et les animations s'arrêtent vues de loin.",
+    "en": "All the trains are redrawn, with far more detail. You can zoom in a little closer, and animations stop when seen from afar."
   }
 }
