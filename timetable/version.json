@@ -1,16 +1,16 @@
 {
-  "versionCode": 148,
-  "versionName": "b148",
+  "versionCode": 149,
+  "versionName": "b149",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/148/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/148/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/148/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/148/part-03"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/149/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/149/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/149/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/149/part-03"
   ],
-  "size": 149590280,
-  "sha256": "bbea0e205b2e047d598acdae8edd126aaab25c185059f307fe6bed79b4bb63ad",
+  "size": 150721002,
+  "sha256": "4453511264ad27f70b092df05470bb976272831a9b3b03ef27ca872dabb88981",
   "notes": {
-    "fr": "Des voyageurs bien moins nombreux et plus crédibles, une fiche de ville plus claire, des trains qui gardent leur couleur.",
-    "en": "Far fewer, more believable passengers, a clearer town page, and trains that keep their colour."
+    "fr": "Des icônes bien nettes. Tirer une voie sur un quai l'y raccorde, et un tracé refusé dit la vraie raison. Les villes comptent les voyageurs qui partent « autrement » au lieu de la voiture.",
+    "en": "Crisp icons. Dragging a track onto a platform connects it, and a refused track gives the real reason. Towns count travellers going \"another way\" instead of by car."
   }
 }
