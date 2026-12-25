@@ -1,27 +1,28 @@
 {
-  "versionCode": 158,
-  "versionName": "b158",
+  "versionCode": 159,
+  "versionName": "b159",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/158/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/158/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/158/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/158/part-03",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/158/part-04"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/part-03",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/part-04",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/part-05"
   ],
-  "size": 212282078,
-  "sha256": "8c4283ff3d8afb8674039209a92972edd3d34409bb93ccd47a6df9b0c481b1f0",
+  "size": 263718374,
+  "sha256": "86dd9bae2b69773e8d2d377757e8b6bdb311afb3307de814e328b91a7d46c9d9",
   "linux": {
     "parts": [
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/158/deb-00",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/158/deb-01",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/158/deb-02",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/158/deb-03"
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/deb-00",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/deb-01",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/deb-02",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/deb-03"
     ],
-    "size": 135155352,
-    "sha256": "297ebc1e6a354bfa2cb97dd0786b7848973e4cf8001cb1dabb4d38370a4fc9f4"
+    "size": 175204400,
+    "sha256": "ca3ef9938a23351729f48a30ec2b47dd32982bd595691a3db9bff39d91e5b890"
   },
   "notes": {
-    "fr": "Nouveau tableau de bord « Ma compagnie » : lignes, trains, gares et finances au même endroit. Tous les boutons sont en haut. L'argent gagné monte de la gare. La fumée des trains à deux locomotives est corrigée et le menu du bas ne change plus de taille.",
-    "en": "New “My company” dashboard: lines, trains, stations and finances in one place. All the buttons are at the top. Money earned rises from the station. The smoke of trains with two locomotives is fixed and the bottom menu no longer changes size."
+    "fr": "Le centre de recherche, sept étapes jusqu'à la fusion, et les locomotives électriques avec leurs caténaires.",
+    "en": "The research centre, seven stages up to fusion, and electric locomotives with their overhead wires."
   }
 }
