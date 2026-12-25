@@ -1,28 +1,28 @@
 {
-  "versionCode": 159,
-  "versionName": "b159",
+  "versionCode": 160,
+  "versionName": "b160",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/part-03",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/part-04",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/part-05"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/part-03",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/part-04",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/part-05"
   ],
-  "size": 263718374,
-  "sha256": "86dd9bae2b69773e8d2d377757e8b6bdb311afb3307de814e328b91a7d46c9d9",
+  "size": 263722470,
+  "sha256": "ed3906962c176484d1c1d7919946d8d25bea14c668fed057ee80bbca1b1c3687",
   "linux": {
     "parts": [
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/deb-00",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/deb-01",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/deb-02",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/159/deb-03"
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/deb-00",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/deb-01",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/deb-02",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/deb-03"
     ],
-    "size": 175204400,
-    "sha256": "ca3ef9938a23351729f48a30ec2b47dd32982bd595691a3db9bff39d91e5b890"
+    "size": 175210236,
+    "sha256": "7c88d7d69e0cde9343c7cf6627f63eb00fffa02cb9287486f72f16f86b6e4cfa"
   },
   "notes": {
-    "fr": "Le centre de recherche, sept étapes jusqu'à la fusion, et les locomotives électriques avec leurs caténaires.",
-    "en": "The research centre, seven stages up to fusion, and electric locomotives with their overhead wires."
+    "fr": "Le centre de recherche se retrouve sur la carte et dans « Ma compagnie », et son budget démarre dès le deuxième mois.",
+    "en": "The research centre can be found on the map and in “My company”, and its budget starts from the second month."
   }
 }
