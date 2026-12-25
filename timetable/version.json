@@ -1,25 +1,27 @@
 {
-  "versionCode": 156,
-  "versionName": "b156",
+  "versionCode": 157,
+  "versionName": "b157",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/156/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/156/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/156/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/156/part-03"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/157/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/157/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/157/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/157/part-03",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/157/part-04"
   ],
-  "size": 172269200,
-  "sha256": "503faaf54fbd50cf059286a930cc0deec0e7dd5cb2fe8d6e61f90cb0937fcd27",
+  "size": 212257065,
+  "sha256": "4fde8ce1a23e5ac905863b5c78b3aebe0b454531f9fe70d4e5185ca00277ba60",
   "linux": {
     "parts": [
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/156/deb-00",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/156/deb-01",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/156/deb-02"
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/157/deb-00",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/157/deb-01",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/157/deb-02",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/157/deb-03"
     ],
-    "size": 96762856,
-    "sha256": "b44f4ecfb90d3ed9eee8886afe4d59f389647cbe8ebd82c6d85cb95bf3636e18"
+    "size": 135156216,
+    "sha256": "1c9e5823dec2b44b54cbbd572f900b640c2ac45c014fa9f27db8060ab49b65eb"
   },
   "notes": {
-    "fr": "Sons plus discrets : la campagne vide est silencieuse, vaches et moutons s'entendent près des troupeaux, les oiseaux sont rares et légers dans les villages et les fermes, et les trains s'effacent quand la vue s'éloigne. Dans la boutique, la locomotive suit le doigt.",
-    "en": "Quieter sounds: the empty countryside is silent, cows and sheep are heard near the herds, birds are rare and soft in villages and farms, and trains fade as the view moves away. In the shop, the locomotive follows your finger."
+    "fr": "Beaucoup plus de locomotives et de wagons, à vapeur et diesel. Une locomotive à chaque bout pour repartir en 2 minutes au terminus. Nouvelle monnaie, la Transport Lire, avec des prix qui montent chaque année, et départ possible en 1930, 1955, 1975 ou 2005. Commencez une nouvelle partie.",
+    "en": "Many more steam and diesel locomotives and cars. A locomotive at each end lets a train leave the terminus in 2 minutes. New money, the Transport Lira, with prices that rise every year, and a start in 1930, 1955, 1975 or 2005. Please start a new game."
   }
 }
