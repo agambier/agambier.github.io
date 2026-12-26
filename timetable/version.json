@@ -1,28 +1,30 @@
 {
-  "versionCode": 160,
-  "versionName": "b160",
+  "versionCode": 161,
+  "versionName": "b161",
   "parts": [
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/part-00",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/part-01",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/part-02",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/part-03",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/part-04",
-    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/part-05"
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/161/part-00",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/161/part-01",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/161/part-02",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/161/part-03",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/161/part-04",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/161/part-05",
+    "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/161/part-06"
   ],
-  "size": 263722470,
-  "sha256": "ed3906962c176484d1c1d7919946d8d25bea14c668fed057ee80bbca1b1c3687",
+  "size": 293924676,
+  "sha256": "bbd0ff98097a1a34dc456f2921d21989ec7186db1482e25ce460f3a3ed1d08b9",
   "linux": {
     "parts": [
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/deb-00",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/deb-01",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/deb-02",
-      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/160/deb-03"
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/161/deb-00",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/161/deb-01",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/161/deb-02",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/161/deb-03",
+      "https://raw.githubusercontent.com/agambier/agambier.github.io/timetable-apk/161/deb-04"
     ],
-    "size": 175210236,
-    "sha256": "7c88d7d69e0cde9343c7cf6627f63eb00fffa02cb9287486f72f16f86b6e4cfa"
+    "size": 202910208,
+    "sha256": "c352f43176b68303428e2d639e762fc269c43f7e49e3ee198f0aba8aa654afeb"
   },
   "notes": {
-    "fr": "Le centre de recherche se retrouve sur la carte et dans « Ma compagnie », et son budget démarre dès le deuxième mois.",
-    "en": "The research centre can be found on the map and in “My company”, and its budget starts from the second month."
+    "fr": "Trains à grande vitesse jusqu'à 500 km/h, billets plus chers quand le train va vite, voyages jusqu'à 60 km, cartes de 77 et 102 km.",
+    "en": "High-speed trains up to 500 km/h, dearer tickets on faster trains, journeys up to 60 km, maps of 77 and 102 km."
   }
 }
